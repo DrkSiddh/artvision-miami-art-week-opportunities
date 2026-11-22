@@ -1,65 +1,26 @@
 # ArtVision Podcast Special Segment: Miami Art Week Opportunities
 
-**Style: Casual coffee chat with a knowledgeable friend. Encouraging, uplifting, never punching down.**
+**Script Format: Conversational Friend Over Coffee**
 
----
+Hey, so grab your coffee — or whatever’s in that cup — because I just got back from digging through every open call, Instagram post, and X thread I could find for Miami Art Week this year. And listen, the big formal ones mostly closed already, which is classic Art Week energy, but there are still real doors open, especially if you’re into digital, physical, or that Web3 crossover vibe. We’re talking free or nearly free for the artist, and if you get in, you’re exhibiting during the week itself. No gatekeeping energy here — just clear deadlines, what they want, and where to go.
 
-Hey, so grab your coffee — or whatever’s in that cup — and let me catch you up on what’s still open for exhibiting during Miami Art Week this year.
+First up, and this one feels solid for physical work: **Downtown Miami Art Week**. They’ve got three gallery spaces on East Flagler Street — Aura Copeland Gallery, Les Couleurs Art Collective, and Aura Copeland Contemporary. Exhibition runs December 1 through 6, with a VIP preview the night of November 30. Deadline is rolling right now, so don’t sleep on it. They’re looking for contemporary visual art from emerging and established artists. You deliver your work (there are delivery windows), and it’s free to participate. No application fee. Google “Downtown Miami Art Week lescouleursmiamibeach” or go straight to lescouleursmiamibeach.com/artweek. They also said email your work to Lcmiamiarts@outlook.com. Receipts: basically your pieces plus contact info. Encouraging as hell — they’re building a multi-location show right in the historic district, sponsored by Mana Common. If your work is ready to hang or install, this is your move.
 
-First off, Miami Art Week runs November 30 through December 6, 2026. Art Basel Miami Beach is right in the middle of that, December 4–6 at the Convention Center. The whole city turns into this massive art playground, and while a lot of the big open calls already closed (October was busy), there are still a few doors open if you move fast or keep an eye on rolling ones.
+Next, a more community-print vibe that still lands during the energy of the week: **From Miami Publications**. They’re taking submissions for their third volume, the New Years Edition, releasing in January. Deadline is December 4, 2026. They want journalism, poetry, short stories, graphic/fine art, photography, comics — basically anything that feels rooted in Miami. Submit to frommiami2026@gmail.com. Include your name or alias. Writing in PDF, images as high-quality JPEGs. Comics go to a separate email (offmenuallday@gmail.com) as four-panel strips. No fee. Google “From Miami Publications open call” or hit their Instagram @frommiamipublications. It’s not a wall exhibition, but it’s published visibility circulating in the Miami scene right when everyone’s in town. Questions are minimal — just the work and your credit name.
 
-## Opportunity 1: Downtown Miami Art Week 2026 – Rolling Registration
+Then there’s **The Reflection Diaries IV** from Palmas de Luna. Deadline December 12. Theme is “Reflections” — abstract or literal, drawing, painting, photography, collage, mix media, even diary entries or poetry. It’s a family-friendly end-of-year exhibition. Check Instagram @palmasdeluna for the form link in bio, or email palmasdeluna@gmail.com. Free to submit. They’re at Artworks Associates / their new space. Google “Palmas de Luna Reflection Diaries IV Miami.” Super supportive of all skill levels. Receipts: your work samples plus contact.
 
-This one is happening right now. Downtown Miami Art Week, fourth edition, across three galleries on East Flagler Street: Aura Copeland Gallery at 209, Les Couleurs Art Collective at 125, and Aura Copeland Contemporary at 129. Exhibition December 1–6, VIP Preview November 30, 7–10 PM. Curated by Gabrielly Paz, sponsored by Mana Common. They’re looking for emerging and established contemporary artists — physical work mostly, paintings, sculpture, etc. It’s a professionally presented multi-space show with public hours and private appointments.
+Now the Web3/crypto adjacent one that’s pure community: In collaboration with One Love Art DAO, **BrunchByFidel** is exhibiting 25 artists at Hotel YVE during Miami Art Week. The formal One Love FRONTERA open call closed November 15, but this social version is live: Follow the tagged profiles, share ONE piece of art, tag one friend. That’s the application. Selected work shows at the YVE Hotel gallery. Event is during Art Week (Dec 1-6ish). Search X for “OPEN CALL FOR MIAMI FidelEverywhere OneLoveArtDAO” or the post from mid-November. No fee, no long form. Just engagement. They’re looking for work that challenges perspectives. Perfect for digital or crypto artists who already live on the timeline.
 
-**Deadline:** Rolling / check availability soon, because Art Week is right around the corner and delivery windows were earlier in November.
+One with a small fee, but worth mentioning because the access is real: **Fridge Art Fair Miami Beach**. Small 2D works 30x30 inches or smaller. Fee $35. They extended deadlines in the past; check if still open via fridgeartfair.com/submissions or their CaFÉ link. Event December 1-6 across South Beach venues (Uma House, Habitat Hyett, etc.). Theme is Gianni • Madonna • Coconuts — glamorous South Beach energy. Prestigious independent fair vibe, and the fee gets you considered for inclusion in a multi-venue fair during the week. Clear reason: booth/space access and visibility at a known satellite. Google “Fridge Art Fair Miami 2026 open call.”
 
-**What they’re looking for:** Original contemporary visual art. You register by reserving wall space.
+Also keep an eye on One Love Art DAO’s FRONTERA programming at YVE Hotel — exhibitions, open studio, AR art walk. Even if the main call closed, they have partner opportunities. Search “FRONTERA One Love Art DAO Miami.”
 
-**Application details:** Registration is via their MoonClerk link on the site. From past years and guidelines, there is a fee for the wall space reservation (it covers the professional presentation and installation). Why the fee? You get curated placement in three gallery spaces during the peak of Art Week, VIP preview access, sales opportunity (they take a commission), and real foot traffic from collectors and visitors. Prestigious local activation in the historic Flagler District.
+That’s the current open or just-closed-but-still-relevant list. Most of the big formal digital projection or magazine print calls closed in October. The ones still breathing are the gallery group shows, the print zine, the social/Web3 collabs, and the small-fee fair. Check the database file for exact fields — deadline, looking for, event dates, exhibit location, URL, questions/receipts, fee status. We can add more daily as they pop up. Stay encouraged — your work has a place this week if you move on the ones that are still accepting.
 
-**How many questions / materials:** Registration form for space size + artist info. Then you deliver physical work with inventory sheet, photos of each piece, labels (name, title, medium, dimensions, price), and hanging hardware. Roughly bio/contact + 3–5 pieces typical, plus the physical receipts.
-
-**URL / where to go:** https://www.lescouleursmiamibeach.com/artweek 
-Google: “Downtown Miami Art Week 2026 artist registration” or email Lcmiamiarts@outlook.com / curator Gabrielly Paz at contact@gabriellypaz.com.
-
-It’s not free, but if you want a real physical gallery presence right in the middle of the week, this is one of the clearer remaining paths.
-
-## Opportunity 2: From Miami Publications – January 2027 Submissions
-
-Deadline: Friday, December 4, 2026. They accept art, photography, writing, and comics. While not a pure Art Week exhibition, it’s Miami-focused and the deadline falls right at the end of the week, so selected work could connect to the energy.
-
-**What they’re looking for:** Local/Miami-inspired visual and literary work.
-
-**Fee:** Appears free (publication open call).
-
-**Materials:** Check their Instagram @frommiamipublications for exact form. Typically portfolio images, bio, statement.
-
-**Where:** Search Instagram @frommiamipublications or Google “From Miami publications submissions”.
-
-## Opportunity 3: Port Everglades Cruise Terminal 25 Mural – Public Art
-
-Deadline: Monday, December 21, 2026, 11:59 PM ET. For South Florida-based artists. This is a permanent public mural commission at the cruise terminal — high visibility for thousands of travelers.
-
-**What they’re looking for:** Mural proposals that fit the terminal environment.
-
-**Fee:** Free to apply (public art call).
-
-**Materials:** Likely proposal, images of past work, bio, concept. Standard public art package.
-
-**Where:** Broward County Public Art / Port Everglades channels. Google “Port Everglades Terminal 25 mural open call 2026”.
-
-## Quick Note on Recently Closed Strong Ones (for context / next year)
-
-- **One Love Art DAO – FRONTERA** (Web3 / digital friendly): Closed Nov 15. Exhibition at Hotel Yve during Art Week. Free form submission. Great crypto-adjacent nonprofit collective. Watch them next year.
-- **Render Network – Miami After Dark**: Large-scale projection on Miami Beach, free, digital art, rendering credits provided. Closed late October / mid-November. Perfect Web3/tech crossover.
-- **SaveArtSpace – As Above, So Below**: Bus shelter public art, $35 fee (tax-deductible, supports ad space). Closed Oct 19. Theme of cosmic/earthly patterns.
-
-## Database Reminder
-
-We’re building a searchable running database. Type keywords like “MIAMI”, “Web3”, “free”, or the URL, and open opportunities with clear deadlines will surface. Every day we can drop 1–3 fresh ones before they expire. Check the repo for the latest JSON entries.
-
-Keep creating. The week is coming — get your work in front of people. You’ve got this.
-
----
-*Generated for ArtVision brand podcast special segment. Always verify current deadlines and details on the original sites.*
+URLs to start:
+- https://www.lescouleursmiamibeach.com/artweek
+- frommiami2026@gmail.com / Instagram @frommiamipublications
+- Instagram @palmasdeluna
+- X search: FidelEverywhere OneLoveArtDAO Miami
+- https://www.fridgeartfair.com/submissions
