@@ -1,18 +1,20 @@
-# ArtVision Miami Art Week Opportunities Database
+# ArtVision Miami Art Week Opportunities
 
-Running, searchable database of exhibition opportunities (especially free or low-fee, digital/physical, Web3-friendly) during Miami Art Week.
+Running database and narrative scripts for free or low-barrier opportunities to exhibit digital or physical art during Miami Art Week, with special attention to web3/crypto-related organizations and curators.
 
-## How to Use
+For the ArtVision brand podcast special segment.
 
-- **Narrative script**: `narrative_script.md` — ready-to-read podcast segment in casual, encouraging coffee-chat voice.
-- **Database**: `opportunities_database.json` — structured entries. Search by keyword (e.g. "MIAMI", "Web3", "free", deadline, URL).
+## Files
 
-## Daily Workflow Idea
+- `narrative_script.md` — Conversational podcast script (friend over coffee style)
+- `opportunities_database.json` — Searchable database of opportunities (filter by location keywords like MIAMI, status open/closed, URLs, deadlines)
 
-Each day, scan for 1–3 new open opportunities with clear deadlines, add them to the JSON (with status, fee, materials count, etc.), and update the narrative as needed.
+## Usage
 
-## Voice Guidelines
+Search the JSON by keyword (e.g. "Miami"), status "open", or web3_crypto true. Deadlines are ISO dates. Update daily with new 1-3 opportunities.
 
-Encouraging, uplifting, never punching down. Clear deadlines, what they want, event dates, URLs, Google search terms.
+Voice: encouraging, uplifting, never punching down.
 
-Last updated: November 18, 2026.
+## Notes
+
+Prioritize free opportunities that include event entry. Fees only for highly prestigious cases with clear value. Track application questions and required materials (receipts).
